@@ -23,11 +23,11 @@
 lexer部で記述された字句解析器はNFAから状態数の最小なDFAに変換されコード化されます。
 
 ## 使用可能な正規表現
-| Left align | Right align | Center align |
-|:-----------|------------:|:------------:|
-| This       |        This |     This     |
-| column     |      column |    column    |
-| will       |        will |     will     |
-| be         |          be |      be      |
-| left       |       right |    center    |
-| aligned    |     aligned |   aligned    |
+|`a b`|aとbの連結|
+|`.`|任意の文字とマッチ|
+|`.`|任意の文字にマッチ|
+|`[A-Z]`|文字クラス|
+|`a*`|0個以上のaにマッチ|
+|`a+`|1個以上のaにマッチ|
+|`a?`|0個か1個のaにマッチ|
+|`a|b`|aかbにマッチ|
