@@ -57,3 +57,6 @@ struct semantic_action{
     }
 };
 ```
+
+  
+[[»出力されたソースコードの利用方法 (c plusplus) 4|出力されたソースコードの利用方法-(c-plusplus)-4]]
