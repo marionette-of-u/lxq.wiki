@@ -3,20 +3,21 @@
 - `mylexer.hpp`<br>生成された字句解析器本体。<br>ここにtokenのclass enumが定義してあります。
 - `myparser.hpp`<br>生成された構文解析器本体。<br>基本的にはこのヘッダファイルをincludeして構文解析を行います。
 
+```
     #include <iostream>
     #include <cstdlib>
     #include "lxq.hpp"
     #include "mylexer.hpp"
     #include "myparser.hpp"
-
+    
     // セマンティックデータとセマンティックアクション
     // ここあたりは人力で書く
-
+    
     struct semantic_data : public lxq::semantic_data{
         semantic_data(double value) : value(value){}
         double value;
     };
-
+    
     struct semantic_action{
         double default_value(){
             return 0.0;
@@ -94,3 +95,4 @@
 
         return 0;
     }
+```
