@@ -21,3 +21,13 @@
 この場合は`ud`に対して`[make_id]`が相当します。  
 アクションが指定されておらずセマンティックデータを生成できないトークンが構文規則中に引数として渡す事が可能なように記述されているとエラーが発生します。  
 lexer部で記述された字句解析器はNFAから状態数の最小なDFAに変換されコード化されます。
+
+## 使用可能な正規表現
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       |        This |     This     |
+| column     |      column |    column    |
+| will       |        will |     will     |
+| be         |          be |      be      |
+| left       |       right |    center    |
+| aligned    |     aligned |   aligned    |
