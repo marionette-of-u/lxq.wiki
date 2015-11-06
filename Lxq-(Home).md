@@ -1,6 +1,8 @@
 lxqは字句解析器及び構文解析器を宣言的に記述、自動生成するためのプログラムです。今のところC++のコードを生成します。  
 処理できる構文クラスはLALR(1)です。  
 
+## Binary
+[Download (Win8.1 or later x86)](https://github.com/marionette-of-u/lxq/raw/master/bin/win8.1_x86/lxq.exe)
 ## 基本的な使用方法
 [[コマンドライン|コマンドライン]]
 
