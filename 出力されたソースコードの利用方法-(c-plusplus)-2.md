@@ -1,6 +1,6 @@
 ### セマンティックデータ
 
-```
+```cpp
     struct semantic_data : public lxq::semantic_data{
         semantic_data(double value) : value(value){}
         double value;
