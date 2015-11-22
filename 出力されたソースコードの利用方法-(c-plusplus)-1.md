@@ -2,7 +2,7 @@
 
 ### include
 
-```
+```cpp
     #include <iostream>
     #include <cstdlib>
     #include "lxq.hpp"
