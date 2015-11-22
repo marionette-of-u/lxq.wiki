@@ -55,6 +55,19 @@ struct semantic_action{
         semantic_data *x = static_cast<semantic_data*>(x_);
         return new semantic_data(-x->value);
     }
+
+    // プリント.
+    lxq::semantic_data *print(lxq::semantic_data *x_){
+        semantic_data *x = static_cast<semantic_data*>(x_);
+        std::cout << x->value << std::endl;
+        return nullptr;
+    }
+
+    // エラー復帰.
+    lxq::semantic_data *recover(){
+        std::cout << "reenter expr." << std::endl;
+        return nullptr;
+    }
 };
 ```
 
