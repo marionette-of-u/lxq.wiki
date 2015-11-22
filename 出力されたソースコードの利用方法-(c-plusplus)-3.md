@@ -7,7 +7,7 @@
 `make_id`だけは特別で、こちらはlexer部でidのアクションに指定されています。  
 解析結果の文字列のiteratorから数値へ変換できるようにしておきます。  
 
-```
+```cpp
 struct semantic_action{
     // lexer用.
     // 文字列(range)から値を生成する.
