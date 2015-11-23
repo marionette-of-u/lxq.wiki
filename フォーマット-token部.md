@@ -6,7 +6,7 @@
             mul, div;
             add, sub;
         }
-        left_paren, right_paren;
+        l_paren, r_paren, recover, semicolon;
         id;
     }
 
