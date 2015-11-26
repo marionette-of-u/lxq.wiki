@@ -12,7 +12,7 @@ lexer部にはトークンに正規表現を結びつけて記述することに
         l_paren = _"\("_;
         r_paren = _"\)"_;
         semicolon = _";"_;
-        recover = _"recover"_
+        recover = _"recover"_;
 
         [make_id]
         id = _"[0-9]+"_;
